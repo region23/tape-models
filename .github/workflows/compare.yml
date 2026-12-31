@@ -1,0 +1,68 @@
+name: Verify TinyASR
+on:
+  workflow_call:
+    inputs:
+      from_scan:
+        type: boolean
+        default: false
+      baseline:
+        type: string
+        default: ''
+permissions:
+  contents: read
+jobs:
+  paired:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-26, windows-2025]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+        if: inputs.from_scan
+        with:
+          name: scan
+          path: scan
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        if: inputs.baseline != ''
+        with:
+          ref: ${{ inputs.baseline }}
+          path: previous
+          persist-credentials: false
+      - name: Compare Tape's native ASR on synthetic speech and silence
+        shell: bash
+        env:
+          BASE: ${{ inputs.baseline != '' && 'previous/sources.json' || 'sources.json' }}
+          CANDIDATE: ${{ inputs.from_scan && 'scan/proposal.json' || 'sources.json' }}
+          PYTHONUTF8: '1'
+        run: python3 scripts/compat.py --baseline "$BASE" --candidate "$CANDIDATE"
+
+  package:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+        if: inputs.from_scan
+        with:
+          name: scan
+          path: scan
+      - name: Rehearse release with the pinned SHA-256 values
+        env:
+          SOURCE: ${{ inputs.from_scan && 'scan/proposal.json' || 'sources.json' }}
+        run: |
+          python3 scripts/release.py --sources "$SOURCE" --id tinyasr-ru-it
+          (cd dist && sha256sum --strict -c SHA256SUMS)
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: release-preview
+          path: |
+            dist/models.json
+            dist/SHA256SUMS
+          retention-days: 14

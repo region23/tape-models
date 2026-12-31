@@ -1,0 +1,64 @@
+name: Publish approved TinyASR
+on:
+  workflow_dispatch:
+    inputs:
+      approve_sha256:
+        description: 'Full SHA-256 of the approved uncompressed weights on main'
+        required: true
+        type: string
+permissions:
+  contents: read
+concurrency: publish-tinyasr
+jobs:
+  confirm:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s tests -v
+      - name: Require exact owner-selected digest
+        env:
+          APPROVE: ${{ inputs.approve_sha256 }}
+        run: |
+          test "$APPROVE" = "$(jq -r '.sources[] | select(.id == "tinyasr-ru-it") | .sha256' sources.json)"
+  verify:
+    needs: confirm
+    uses: ./.github/workflows/compare.yml
+  publish:
+    needs: verify
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      id-token: write
+      attestations: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Stage verified archive and license
+        run: |
+          python3 scripts/release.py --id tinyasr-ru-it
+          (cd dist && sha256sum --strict -c SHA256SUMS)
+      - uses: actions/attest@1e69f48acb82d1966a394da916b4c1698aa569d6
+        id: provenance
+        with:
+          subject-path: 'dist/*'
+          create-storage-record: false
+      - name: Publish new immutable release after verifying the signed catalog
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BUNDLE: ${{ steps.provenance.outputs.bundle-path }}
+        run: |
+          set -euo pipefail
+          test "$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)" = "$GITHUB_SHA"
+          test "$(gh api "repos/$GITHUB_REPOSITORY/immutable-releases" --jq .enabled)" = true
+          cp "$BUNDLE" dist/provenance.jsonl
+          gh attestation verify dist/models.json --bundle dist/provenance.jsonl --repo "$GITHUB_REPOSITORY" --signer-workflow "$GITHUB_REPOSITORY/.github/workflows/release.yml"
+          tag=$(jq -r .tag dist/models.json)
+          gh release create "$tag" dist/* --target "$GITHUB_SHA" --title "$tag" \
+            --notes "TinyASR-RU-IT · API 10 · INT4 · ru/en/uk. See models.json for the pinned upstream and digests. Includes the original Apache-2.0 license."

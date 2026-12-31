@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "sources": [
+    {
+      "id": "tinyasr-ru-it",
+      "provider": "huggingface",
+      "repo": "alesha-pro/TinyASR-RU-IT",
+      "revision": "c3d8df9b27118436ae9df41742723c4b245c2f48",
+      "path": "en-ru-uk.tzf.gz",
+      "license_path": "LICENSE",
+      "license_sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
+      "format": "gzip",
+      "source_sha256": "19095dbbc304eb28293facf1270681c0ebb316311901f8fd925fce3454119645",
+      "file": "en-ru-uk.tzf",
+      "sha256": "93a098c8826cf91c36ecdcfb8b07a8687be23bdf7b69c4073edfa012b9924e36"
+    },
+    {
+      "id": "silero-vad",
+      "provider": "github",
+      "repo": "dkaraush/tinyasr",
+      "revision": "c2e03f26442ab2e4b9e14c3919a85eede2f86d84",
+      "path": "models/silero_vad.onnx.gz",
+      "format": "gzip",
+      "source_sha256": "4f4fd094f7d05a852d037c5c190c91fd2c0b87047f4f788da63ad7322e7fbc13",
+      "file": "silero_vad.onnx",
+      "sha256": "f6f4407b41e05e277e7f5cfd9b9ae957b1dfe763c6076a934734c0b448e09b31"
+    },
+    {
+      "id": "tinylid",
+      "provider": "github",
+      "repo": "dkaraush/tinyasr",
+      "revision": "c2e03f26442ab2e4b9e14c3919a85eede2f86d84",
+      "path": "models/tinylid.bin.gz",
+      "format": "gzip",
+      "source_sha256": "3c5a84e8ef21c8245f07a9fe1f3ea2c0bf1366b2a2db7ecc26668d491ecf8e79",
+      "file": "tinylid.bin",
+      "sha256": "fd4535843d26625a3267b5ca269e145007c62188da718672930bb409653e64bc"
+    },
+    {
+      "id": "pyannote-segmentation",
+      "provider": "github-release",
+      "repo": "k2-fsa/sherpa-onnx",
+      "revision": "speaker-segmentation-models",
+      "watch_tag": "speaker-segmentation-models",
+      "path": "sherpa-onnx-pyannote-segmentation-3-0.tar.bz2",
+      "format": "tar.bz2",
+      "member": "sherpa-onnx-pyannote-segmentation-3-0/model.onnx",
+      "source_sha256": "24615ee884c897d9d2ba09bb4d30da6bb1b15e685065962db5b02e76e4996488",
+      "file": "segment.onnx",
+      "sha256": "220ad67ca923bef2fa91f2390c786097bf305bceb5e261d4af67b38e938e1079"
+    },
+    {
+      "id": "wespeaker",
+      "provider": "github-release",
+      "repo": "k2-fsa/sherpa-onnx",
+      "revision": "speaker-recongition-models",
+      "watch_tag": "speaker-recongition-models",
+      "path": "wespeaker_en_voxceleb_resnet34.onnx",
+      "format": "raw",
+      "source_sha256": "6928c40c3b5c695352998c261cb6f2250c4e52a991e324c0f63c2e10fe7c31f8",
+      "file": "speaker.onnx",
+      "sha256": "6928c40c3b5c695352998c261cb6f2250c4e52a991e324c0f63c2e10fe7c31f8"
+    },
+    {
+      "id": "fastaec",
+      "provider": "github",
+      "repo": "realtime-ai/FastAEC",
+      "revision": "86e89edb97c721ac4b1857d2c18a2c046113aada",
+      "path": "fastaec/models/fastaec_16k.onnx",
+      "license_path": "NOTICE",
+      "license_sha256": "c44946ca77563c822b855a4a9004e06f87000373ee778b8f2ca3608248505a24",
+      "format": "raw",
+      "source_sha256": "566ac2014fec44c2dbb18ecddbf128e536e21ca6f1caadd36e88a44c0fa3663b",
+      "file": "echo.onnx",
+      "sha256": "566ac2014fec44c2dbb18ecddbf128e536e21ca6f1caadd36e88a44c0fa3663b"
+    },
+    {
+      "id": "nemotron",
+      "provider": "huggingface",
+      "repo": "sakasegawa/Nemotron-3-Diarization-GGUF",
+      "revision": "9096d41cb78bba7ac882b96d453e25239eac692b",
+      "path": "Nemotron-3-Diarization-99M-Q8_0.gguf",
+      "license_path": "LICENSE.OpenMDW-1.1",
+      "license_sha256": "2ab44b68365473c112f5092211a38f231cb23e50de68b75a13369adbd76a74df",
+      "format": "raw",
+      "source_sha256": "336df6350dce2ea5ff06aa6e2b249d331a859ced13305fbb45c44bdb3c0abe20",
+      "file": "nemotron-q8.gguf",
+      "sha256": "336df6350dce2ea5ff06aa6e2b249d331a859ced13305fbb45c44bdb3c0abe20"
+    },
+    {
+      "id": "redimnet2",
+      "provider": "github-release",
+      "repo": "PalabraAI/redimnet2",
+      "revision": "v1.0.0",
+      "kind": "checkpoint",
+      "path": "b2-vox2-lm.pt",
+      "format": "raw",
+      "source_sha256": "0545a29679a87fe1c662d2bbd05e3b3fe0d1b392832729abaa135e4079a2f77a",
+      "export_revision": "c5bbe0b76e37df698c403f8844e41304ceab6307",
+      "file": "redimnet2-b2.onnx",
+      "sha256": "61db305f92565228247b2f4ff5d134d0783bb0a5935846cf75981431946d0529"
+    }
+  ]
+}

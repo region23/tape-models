@@ -1,0 +1,70 @@
+name: Monitor model sources
+on:
+  schedule:
+    - cron: '17 6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: model-monitor
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    outputs:
+      tiny: ${{ steps.diff.outputs.tiny }}
+      changes: ${{ steps.diff.outputs.changes }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s tests -v
+      - name: Check all eight sources
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          mkdir scan
+          python3 scripts/monitor.py --output scan/candidates.json || test -s scan/candidates.json
+      - name: Prepare review
+        id: diff
+        run: python3 scripts/review.py | tee -a "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: scan
+          path: scan/*.json
+          retention-days: 30
+      - name: Fail visibly on any source error
+        run: |
+          python3 -c 'import json,sys; sys.exit(bool(json.load(open("scan/candidates.json"))["errors"]))'
+
+  check:
+    if: always() && needs.scan.outputs.tiny == 'true'
+    needs: scan
+    uses: ./.github/workflows/compare.yml
+    with:
+      from_scan: true
+
+  notify:
+    if: always() && needs.scan.outputs.changes == 'true' && github.ref == 'refs/heads/main'
+    needs: [scan, check]
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+        with:
+          name: scan
+          path: scan
+      - name: Open one issue per new digest
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CHECKS: ${{ needs.check.result }}
+        run: python3 scripts/review.py --notify

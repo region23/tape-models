@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.DS_Store
+/scan/
+/dist/
+/candidates.json
+*.pcm
+*.wav
+*.gz
+*.onnx
+*.gguf
+*.tzf
+*.pt
+*.zip
+*.pem
