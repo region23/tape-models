@@ -1,0 +1,20 @@
+{"duration": 103.635625, "pcm_sha256": "ef6ce5fcbb492635f69dbc6c55abc09a9625162a6eecca86964992465762cd07", "tape_asr_sha256": "e4174589f3f1e5c9fa2008df941c4134e672ceac49b3dbee58cbafecdf26edb1"}
+{"round": 0, "runtime": "base", "wall_time": 4.794761041004676, "output_sha256": "8980c42386c82ab6e768ec9a4ba3443cbe7b315b9a46d80c06f3da071c0ad8f6"}
+{"round": 0, "runtime": "candidate", "wall_time": 5.418178333027754, "output_sha256": "6f70907460a24b2420bed265b9c657cd516219de17003caeccbfeeac46e25f0f"}
+{"round": 1, "runtime": "candidate", "wall_time": 5.422726250020787, "output_sha256": "6f70907460a24b2420bed265b9c657cd516219de17003caeccbfeeac46e25f0f"}
+{"round": 1, "runtime": "base", "wall_time": 4.809389292029664, "output_sha256": "8980c42386c82ab6e768ec9a4ba3443cbe7b315b9a46d80c06f3da071c0ad8f6"}
+{"round": 2, "runtime": "base", "wall_time": 4.802867167047225, "output_sha256": "8980c42386c82ab6e768ec9a4ba3443cbe7b315b9a46d80c06f3da071c0ad8f6"}
+{"round": 2, "runtime": "candidate", "wall_time": 5.421596542000771, "output_sha256": "6f70907460a24b2420bed265b9c657cd516219de17003caeccbfeeac46e25f0f"}
+{"round": 3, "runtime": "candidate", "wall_time": 5.4505091669852845, "output_sha256": "6f70907460a24b2420bed265b9c657cd516219de17003caeccbfeeac46e25f0f"}
+{"round": 3, "runtime": "base", "wall_time": 4.8054095830302685, "output_sha256": "8980c42386c82ab6e768ec9a4ba3443cbe7b315b9a46d80c06f3da071c0ad8f6"}
+{"round": 4, "runtime": "base", "wall_time": 4.864571458019782, "output_sha256": "8980c42386c82ab6e768ec9a4ba3443cbe7b315b9a46d80c06f3da071c0ad8f6"}
+{"round": 4, "runtime": "candidate", "wall_time": 5.590770583017729, "output_sha256": "6f70907460a24b2420bed265b9c657cd516219de17003caeccbfeeac46e25f0f"}
+{"round": 5, "runtime": "candidate", "wall_time": 5.618611666955985, "output_sha256": "6f70907460a24b2420bed265b9c657cd516219de17003caeccbfeeac46e25f0f"}
+{"round": 5, "runtime": "base", "wall_time": 4.86749295797199, "output_sha256": "8980c42386c82ab6e768ec9a4ba3443cbe7b315b9a46d80c06f3da071c0ad8f6"}
+{"round": 6, "runtime": "base", "wall_time": 4.856494250008836, "output_sha256": "8980c42386c82ab6e768ec9a4ba3443cbe7b315b9a46d80c06f3da071c0ad8f6"}
+{"round": 6, "runtime": "candidate", "wall_time": 5.49392691598041, "output_sha256": "6f70907460a24b2420bed265b9c657cd516219de17003caeccbfeeac46e25f0f"}
+{"round": 7, "runtime": "candidate", "wall_time": 5.465537249983754, "output_sha256": "6f70907460a24b2420bed265b9c657cd516219de17003caeccbfeeac46e25f0f"}
+{"round": 7, "runtime": "base", "wall_time": 4.8128746249713, "output_sha256": "8980c42386c82ab6e768ec9a4ba3443cbe7b315b9a46d80c06f3da071c0ad8f6"}
+{"round": 8, "runtime": "base", "wall_time": 4.8089241669513285, "output_sha256": "8980c42386c82ab6e768ec9a4ba3443cbe7b315b9a46d80c06f3da071c0ad8f6"}
+{"round": 8, "runtime": "candidate", "wall_time": 5.422437125002034, "output_sha256": "6f70907460a24b2420bed265b9c657cd516219de17003caeccbfeeac46e25f0f"}
+{"medians": {"base": 4.811131958500482, "candidate": 5.458023208484519}, "percent_change": 13.445718295900955}

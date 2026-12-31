@@ -1,0 +1,294 @@
+{
+  "standard": {
+    "baseline": {
+      "mixed_auto": {
+        "cases": 24,
+        "exact": 14,
+        "words": 176,
+        "edit_errors": 18,
+        "wer_percent": 10.23,
+        "terms_present": 29,
+        "terms_total": 40
+      },
+      "mixed_ru": {
+        "cases": 24,
+        "exact": 14,
+        "words": 176,
+        "edit_errors": 18,
+        "wer_percent": 10.23,
+        "terms_present": 29,
+        "terms_total": 40
+      },
+      "controls_auto": {
+        "cases": 3,
+        "exact": 3,
+        "words": 28,
+        "edit_errors": 0,
+        "wer_percent": 0.0,
+        "terms_present": 0,
+        "terms_total": 0
+      },
+      "all_auto": {
+        "cases": 27,
+        "exact": 17,
+        "words": 204,
+        "edit_errors": 18,
+        "wer_percent": 8.82,
+        "terms_present": 29,
+        "terms_total": 40
+      },
+      "mixed_ru_auto_text_equal": 24,
+      "styles_auto": {
+        "latin": {
+          "cases": 6,
+          "exact": 4,
+          "words": 44,
+          "edit_errors": 4,
+          "wer_percent": 9.09,
+          "terms_present": 8,
+          "terms_total": 10
+        },
+        "phonetic": {
+          "cases": 6,
+          "exact": 2,
+          "words": 44,
+          "edit_errors": 7,
+          "wer_percent": 15.91,
+          "terms_present": 5,
+          "terms_total": 10
+        },
+        "joined": {
+          "cases": 6,
+          "exact": 4,
+          "words": 44,
+          "edit_errors": 3,
+          "wer_percent": 6.82,
+          "terms_present": 8,
+          "terms_total": 10
+        },
+        "paused": {
+          "cases": 6,
+          "exact": 4,
+          "words": 44,
+          "edit_errors": 4,
+          "wer_percent": 9.09,
+          "terms_present": 8,
+          "terms_total": 10
+        }
+      }
+    },
+    "candidate": {
+      "mixed_auto": {
+        "cases": 24,
+        "exact": 15,
+        "words": 176,
+        "edit_errors": 12,
+        "wer_percent": 6.82,
+        "terms_present": 32,
+        "terms_total": 40
+      },
+      "mixed_ru": {
+        "cases": 24,
+        "exact": 15,
+        "words": 176,
+        "edit_errors": 12,
+        "wer_percent": 6.82,
+        "terms_present": 32,
+        "terms_total": 40
+      },
+      "controls_auto": {
+        "cases": 3,
+        "exact": 3,
+        "words": 28,
+        "edit_errors": 0,
+        "wer_percent": 0.0,
+        "terms_present": 0,
+        "terms_total": 0
+      },
+      "all_auto": {
+        "cases": 27,
+        "exact": 18,
+        "words": 204,
+        "edit_errors": 12,
+        "wer_percent": 5.88,
+        "terms_present": 32,
+        "terms_total": 40
+      },
+      "mixed_ru_auto_text_equal": 24,
+      "styles_auto": {
+        "latin": {
+          "cases": 6,
+          "exact": 4,
+          "words": 44,
+          "edit_errors": 3,
+          "wer_percent": 6.82,
+          "terms_present": 8,
+          "terms_total": 10
+        },
+        "phonetic": {
+          "cases": 6,
+          "exact": 2,
+          "words": 44,
+          "edit_errors": 5,
+          "wer_percent": 11.36,
+          "terms_present": 6,
+          "terms_total": 10
+        },
+        "joined": {
+          "cases": 6,
+          "exact": 5,
+          "words": 44,
+          "edit_errors": 1,
+          "wer_percent": 2.27,
+          "terms_present": 9,
+          "terms_total": 10
+        },
+        "paused": {
+          "cases": 6,
+          "exact": 4,
+          "words": 44,
+          "edit_errors": 3,
+          "wer_percent": 6.82,
+          "terms_present": 9,
+          "terms_total": 10
+        }
+      }
+    },
+    "changes_auto": [
+      {
+        "case": "2",
+        "style": "phonetic",
+        "reference": "На встрече обсудим roadmap и соберём feedback",
+        "baseline": "На встрече обсудим Раудмаб и соберём feedback...",
+        "candidate": "На встрече обсудим Raudмаб и соберём feedback...",
+        "delta_edits": 0,
+        "delta_terms": 0
+      },
+      {
+        "case": "3",
+        "style": "latin",
+        "reference": "Сегодня у нас code review с командой",
+        "baseline": "Сегодня у нас код ревью с командой.",
+        "candidate": "Сегодня у нас cold review с командой.",
+        "delta_edits": -1,
+        "delta_terms": 0
+      },
+      {
+        "case": "3",
+        "style": "phonetic",
+        "reference": "Сегодня у нас code review с командой",
+        "baseline": "Сегодня у нас код ревью с командой.",
+        "candidate": "Сегодня у нас код review с командой.",
+        "delta_edits": -1,
+        "delta_terms": 0
+      },
+      {
+        "case": "4",
+        "style": "phonetic",
+        "reference": "После обновления backend снова вернул timeout",
+        "baseline": "После обновления backing снова вернул таймаут...",
+        "candidate": "После обновления Backend снова вернул таймаут...",
+        "delta_edits": -1,
+        "delta_terms": 1
+      },
+      {
+        "case": "4",
+        "style": "joined",
+        "reference": "После обновления backend снова вернул timeout",
+        "baseline": "После обновления back end снова вернул timeout...",
+        "candidate": "После обновления backend снова вернул timeout...",
+        "delta_edits": -2,
+        "delta_terms": 1
+      },
+      {
+        "case": "4",
+        "style": "paused",
+        "reference": "После обновления backend снова вернул timeout",
+        "baseline": "После обновления back end снова вернул timeout...",
+        "candidate": "После обновления backend снова верну timeout...",
+        "delta_edits": -1,
+        "delta_terms": 1
+      },
+      {
+        "case": "6",
+        "style": "joined",
+        "reference": "Открой Slack и посмотри последний bug report",
+        "baseline": "Открой Slack и посмотри последний bug report...",
+        "candidate": "Открой Slack и посмотри последний bug report.",
+        "delta_edits": 0,
+        "delta_terms": 0
+      }
+    ]
+  },
+  "additional": {
+    "baseline": {
+      "ru": {
+        "cases": 20,
+        "exact": 9,
+        "words": 134,
+        "edit_errors": 12,
+        "wer_percent": 8.96,
+        "terms_present": 10,
+        "terms_total": 20
+      },
+      "auto": {
+        "cases": 20,
+        "exact": 9,
+        "words": 134,
+        "edit_errors": 12,
+        "wer_percent": 8.96,
+        "terms_present": 10,
+        "terms_total": 20
+      }
+    },
+    "candidate": {
+      "ru": {
+        "cases": 20,
+        "exact": 9,
+        "words": 134,
+        "edit_errors": 12,
+        "wer_percent": 8.96,
+        "terms_present": 10,
+        "terms_total": 20
+      },
+      "auto": {
+        "cases": 20,
+        "exact": 9,
+        "words": 134,
+        "edit_errors": 12,
+        "wer_percent": 8.96,
+        "terms_present": 10,
+        "terms_total": 20
+      }
+    },
+    "changes_auto": [
+      {
+        "case": "1",
+        "style": "latin",
+        "reference": "Проверь пожалуйста dashboard после запуска сервиса",
+        "baseline": "Проверь, пожалуйста, дашборд после запуска сервиса.",
+        "candidate": "Проверь, пожалуйста, dashboard после запуска сервиса.",
+        "delta_edits": -1,
+        "delta_terms": 1
+      },
+      {
+        "case": "15",
+        "style": "latin",
+        "reference": "После запуска отправим notification в общий канал",
+        "baseline": "После запуска отправим notification в общий канал...",
+        "candidate": "После запуска отправим Notification в общий канал...",
+        "delta_edits": 0,
+        "delta_terms": 0
+      },
+      {
+        "case": "19",
+        "style": "latin",
+        "reference": "Я перенесу задачу в backlog до следующего месяца",
+        "baseline": "Я перенесу задачу в backlog до следующего месяца.",
+        "candidate": "Я перенесу задачу в Backlock до следующего месяца.",
+        "delta_edits": 1,
+        "delta_terms": -1
+      }
+    ]
+  }
+}

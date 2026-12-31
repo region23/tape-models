@@ -1,0 +1,75 @@
+query-v2 test scope=workspace
+tape.speech.unsupported language and optional synthetic integration (depth 0, Direct) native
+  pass cases=1
+Echo, before
+[00:00:00.120] **Микрофон**: Нужно закончить подготовку презентации для заказчика.
+
+[00:00:03.760] **Микрофон**: Финансовый отдел просит уменьшить расходы на рекламу в январе.
+
+[00:00:07.320] **Микрофон**: Отправьте список вопросов до конца рабочего дня.
+Echo, after
+[00:00:00.040] **Speaker 1**: Нужно закончить подготовку презентации для заказчика.
+
+[00:00:03.640] **Speaker 1**: Финансовый отдел просит уменьшить расходы на рекламу в январе.
+
+[00:00:03.880] **Микрофон**: Коллеги, добрый день!
+
+[00:00:05.640] **Микрофон**: Мы решили провести встречу в четверг в десять утра.
+
+[00:00:07.320] **Speaker 1**: Отправьте список вопросов до конца рабочего дня.
+Auto
+[00:00:00.000] **Микрофон**: Коллеги, добрый день, мы решили провести встречу в четверг в десять утра.
+
+[00:00:04.820] **Микрофон**: Good morning everyone.
+
+[00:00:06.300] **Микрофон**: Our team decided to meet on Thursday at 10...
+Three languages
+[00:00:00.000] **Микрофон**: Коллеги, добрый день, мы решили провести встречу в четверг в десять утра.
+
+[00:00:04.820] **Микрофон**: Good morning everyone.
+
+[00:00:06.300] **Микрофон**: Our team decided to meet on Thursday at 10...
+
+[00:00:08.964] **Микрофон**: Наступна зустріч відбудеться в четвер о третій годині.
+Auto with loudspeakers
+[00:00:00.040] **Speaker 1**: Нужно закончить подготовку презентации для заказчика.
+
+[00:00:03.640] **Speaker 1**: Финансовый отдел просит уменьшить расходы на рекламу в январе.
+
+[00:00:03.880] **Микрофон**: Коллеги, добрый день!
+
+[00:00:05.640] **Микрофон**: Мы решили провести встречу в четверг в десять утра.
+
+[00:00:07.320] **Speaker 1**: Отправьте список вопросов до конца рабочего дня.
+SYNTHETIC
+[00:00:00.000] **Speaker ?**: Good
+
+[00:00:00.000] **Микрофон**: Коллеги, добрый день, мы решили провести встречу в четверг в десять утра.
+
+[00:00:00.320] **Speaker 1**: morning everyone.
+
+[00:00:01.440] **Speaker 1**: Our team decided to meet on Thursday at 10.
+
+[00:00:04.200] **Speaker 2**: Thanks very much for the reminder.
+
+[00:00:06.120] **Speaker 2**: I will prepare the documents and send the report to everyone by Wednesday night.
+
+[00:00:10.440] **Speaker 1**: Good morning, everyone.
+
+[00:00:11.840] **Speaker 1**: Our team decided to meet on Thursday at 10.
+
+[00:00:14.640] **Speaker 2**: Thanks very much for the reminder.
+
+[00:00:16.680] **Speaker 2**: Will prepare the documents and send the report to every one by Wednesday night...
+Mixed (ru)
+[00:00:00.000] **Микрофон**: Коллеги, добрый день!
+
+[00:00:01.640] **Микрофон**: Мы решили провести встречу в четверг в десять утра.
+
+[00:00:04.880] **Микрофон**: Good morning, everyone.
+
+[00:00:06.280] **Микрофон**: Our team decided to meet on Thursday at 10...
+Mixed (en)
+[00:00:01.600] **Микрофон**: We receively prevestive stretch of cheetwork thisra good morning everyone our team decided to meet on Thursday at 10...
+
+ok listed=0 picked=16 executed=16 passed=16 failed=0 skipped=0 refused=0

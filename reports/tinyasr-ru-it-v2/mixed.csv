@@ -1,0 +1,55 @@
+runtime,case,style,reference,terms,plan,ru,auto,hits_ru,hits_auto,exact_ru,exact_auto
+Tape,1,latin,Давайте задеплоим новый релиз в production после проверки pull request,production|pull request,0 ru,Давайте задеплоим новый релиз в production после проверки pull request.,Давайте задеплоим новый релиз в production после проверки pull request.,2,2,1,1
+Tape,1,phonetic,Давайте задеплоим новый релиз в production после проверки pull request,production|pull request,0 ru,Давайте задеплоим новый релиз в production после проверки pull request...,Давайте задеплоим новый релиз в production после проверки pull request...,2,2,1,1
+Tape,1,joined,Давайте задеплоим новый релиз в production после проверки pull request,production|pull request,0 ru,Давайте задеплоим новый релиз в production после проверки full request...,Давайте задеплоим новый релиз в production после проверки full request...,1,1,0,0
+Tape,1,paused,Давайте задеплоим новый релиз в production после проверки pull request,production|pull request,0 ru,Давайте задеплоим новый релиз. Production после проверки full request...,Давайте задеплоим новый релиз. Production после проверки full request...,1,1,0,0
+Tape,2,latin,На встрече обсудим roadmap и соберём feedback,roadmap|feedback,0 ru,На встрече обсудим roadmap и соберём feedback...,На встрече обсудим roadmap и соберём feedback...,2,2,1,1
+Tape,2,phonetic,На встрече обсудим roadmap и соберём feedback,roadmap|feedback,0 ru,На встрече обсудим Раудмаб и соберём feedback...,На встрече обсудим Раудмаб и соберём feedback...,1,1,0,0
+Tape,2,joined,На встрече обсудим roadmap и соберём feedback,roadmap|feedback,0 ru,На встрече обсудим roadmap и соберём feedback...,На встрече обсудим roadmap и соберём feedback...,2,2,1,1
+Tape,2,paused,На встрече обсудим roadmap и соберём feedback,roadmap|feedback,0 ru,На встрече обсудим roadmap и соберём feedback...,На встрече обсудим roadmap и соберём feedback...,2,2,1,1
+Tape,3,latin,Сегодня у нас code review с командой,code review,0 ru,Сегодня у нас код ревью с командой.,Сегодня у нас код ревью с командой.,0,0,0,0
+Tape,3,phonetic,Сегодня у нас code review с командой,code review,0 ru,Сегодня у нас код ревью с командой.,Сегодня у нас код ревью с командой.,0,0,0,0
+Tape,3,joined,Сегодня у нас code review с командой,code review,0 ru,Сегодня у нас code review с командой...,Сегодня у нас code review с командой...,1,1,1,1
+Tape,3,paused,Сегодня у нас code review с командой,code review,0 ru,Сегодня у нас code review с командой...,Сегодня у нас code review с командой...,1,1,1,1
+Tape,4,latin,После обновления backend снова вернул timeout,backend|timeout,0 ru,После обновления backend снова вернул timeout...,После обновления backend снова вернул timeout...,2,2,1,1
+Tape,4,phonetic,После обновления backend снова вернул timeout,backend|timeout,0 ru,После обновления backing снова вернул таймаут...,После обновления backing снова вернул таймаут...,0,0,0,0
+Tape,4,joined,После обновления backend снова вернул timeout,backend|timeout,0 ru,После обновления back end снова вернул timeout...,После обновления back end снова вернул timeout...,1,1,0,0
+Tape,4,paused,После обновления backend снова вернул timeout,backend|timeout,0 ru,После обновления back end снова вернул timeout...,После обновления back end снова вернул timeout...,1,1,0,0
+Tape,5,latin,Отправь ссылку на GitHub в общий чат,GitHub,0 ru,Отправь ссылку на GitHub в общий чат...,Отправь ссылку на GitHub в общий чат...,1,1,1,1
+Tape,5,phonetic,Отправь ссылку на GitHub в общий чат,GitHub,0 ru,Отправь ссылку на GitHub в общий чат...,Отправь ссылку на GitHub в общий чат...,1,1,1,1
+Tape,5,joined,Отправь ссылку на GitHub в общий чат,GitHub,0 ru,Отправь ссылку на GitHub в общий чат...,Отправь ссылку на GitHub в общий чат...,1,1,1,1
+Tape,5,paused,Отправь ссылку на GitHub в общий чат,GitHub,0 ru,Отправь ссылку на GitHub в общий чат...,Отправь ссылку на GitHub в общий чат...,1,1,1,1
+Tape,6,latin,Открой Slack и посмотри последний bug report,Slack|bug report,0 ru,Открой Slack и посмотри последний баг репорт.,Открой Slack и посмотри последний баг репорт.,1,1,0,0
+Tape,6,phonetic,Открой Slack и посмотри последний bug report,Slack|bug report,0 ru,Открой Slack и посмотри последний баг репорт.,Открой Slack и посмотри последний баг репорт.,1,1,0,0
+Tape,6,joined,Открой Slack и посмотри последний bug report,Slack|bug report,0 ru,Открой Slack и посмотри последний bug report...,Открой Slack и посмотри последний bug report...,2,2,1,1
+Tape,6,paused,Открой Slack и посмотри последний bug report,Slack|bug report,0 ru,Открой Slack и посмотри последний bug report...,Открой Slack и посмотри последний bug report...,2,2,1,1
+Tape,0,ru,Проверку закончим в четверг после обеда,,0 ru,Проверку закончим в четверг после обеда.,Проверку закончим в четверг после обеда.,0,0,1,1
+Tape,0,en,Please check the latest changes before the meeting,,0 en,Please check the latest changes before the meeting...,Please check the latest changes before the meeting...,0,0,1,1
+Tape,0,turns,Проверку закончим в четверг после обеда Please check the latest changes before the meeting,,0 ru / 50368 en,Проверку закончим в четверг после обеда. Please check the latest changes before the meeting...,Проверку закончим в четверг после обеда. Please check the latest changes before the meeting...,0,0,1,1
+test-1,1,latin,Давайте задеплоим новый релиз в production после проверки pull request,production|pull request,0 ru,Давайте задеплоим новый релиз в production после проверки pull request.,Давайте задеплоим новый релиз в production после проверки pull request.,2,2,1,1
+test-1,1,phonetic,Давайте задеплоим новый релиз в production после проверки pull request,production|pull request,0 ru,Давайте задеплоим новый релиз в production после проверки pull request...,Давайте задеплоим новый релиз в production после проверки pull request...,2,2,1,1
+test-1,1,joined,Давайте задеплоим новый релиз в production после проверки pull request,production|pull request,0 ru,Давайте задеплоим новый релиз в production после проверки full request...,Давайте задеплоим новый релиз в production после проверки full request...,1,1,0,0
+test-1,1,paused,Давайте задеплоим новый релиз в production после проверки pull request,production|pull request,0 ru,Давайте задеплоим новый релиз. Production после проверки full request...,Давайте задеплоим новый релиз. Production после проверки full request...,1,1,0,0
+test-1,2,latin,На встрече обсудим roadmap и соберём feedback,roadmap|feedback,0 ru,На встрече обсудим roadmap и соберём feedback...,На встрече обсудим roadmap и соберём feedback...,2,2,1,1
+test-1,2,phonetic,На встрече обсудим roadmap и соберём feedback,roadmap|feedback,0 ru,На встрече обсудим Raudмаб и соберём feedback...,На встрече обсудим Raudмаб и соберём feedback...,1,1,0,0
+test-1,2,joined,На встрече обсудим roadmap и соберём feedback,roadmap|feedback,0 ru,На встрече обсудим roadmap и соберём feedback...,На встрече обсудим roadmap и соберём feedback...,2,2,1,1
+test-1,2,paused,На встрече обсудим roadmap и соберём feedback,roadmap|feedback,0 ru,На встрече обсудим roadmap и соберём feedback...,На встрече обсудим roadmap и соберём feedback...,2,2,1,1
+test-1,3,latin,Сегодня у нас code review с командой,code review,0 ru,Сегодня у нас cold review с командой.,Сегодня у нас cold review с командой.,0,0,0,0
+test-1,3,phonetic,Сегодня у нас code review с командой,code review,0 ru,Сегодня у нас код review с командой.,Сегодня у нас код review с командой.,0,0,0,0
+test-1,3,joined,Сегодня у нас code review с командой,code review,0 ru,Сегодня у нас code review с командой...,Сегодня у нас code review с командой...,1,1,1,1
+test-1,3,paused,Сегодня у нас code review с командой,code review,0 ru,Сегодня у нас code review с командой...,Сегодня у нас code review с командой...,1,1,1,1
+test-1,4,latin,После обновления backend снова вернул timeout,backend|timeout,0 ru,После обновления backend снова вернул timeout...,После обновления backend снова вернул timeout...,2,2,1,1
+test-1,4,phonetic,После обновления backend снова вернул timeout,backend|timeout,0 ru,После обновления Backend снова вернул таймаут...,После обновления Backend снова вернул таймаут...,1,1,0,0
+test-1,4,joined,После обновления backend снова вернул timeout,backend|timeout,0 ru,После обновления backend снова вернул timeout...,После обновления backend снова вернул timeout...,2,2,1,1
+test-1,4,paused,После обновления backend снова вернул timeout,backend|timeout,0 ru,После обновления backend снова верну timeout...,После обновления backend снова верну timeout...,2,2,0,0
+test-1,5,latin,Отправь ссылку на GitHub в общий чат,GitHub,0 ru,Отправь ссылку на GitHub в общий чат...,Отправь ссылку на GitHub в общий чат...,1,1,1,1
+test-1,5,phonetic,Отправь ссылку на GitHub в общий чат,GitHub,0 ru,Отправь ссылку на GitHub в общий чат...,Отправь ссылку на GitHub в общий чат...,1,1,1,1
+test-1,5,joined,Отправь ссылку на GitHub в общий чат,GitHub,0 ru,Отправь ссылку на GitHub в общий чат...,Отправь ссылку на GitHub в общий чат...,1,1,1,1
+test-1,5,paused,Отправь ссылку на GitHub в общий чат,GitHub,0 ru,Отправь ссылку на GitHub в общий чат...,Отправь ссылку на GitHub в общий чат...,1,1,1,1
+test-1,6,latin,Открой Slack и посмотри последний bug report,Slack|bug report,0 ru,Открой Slack и посмотри последний баг репорт.,Открой Slack и посмотри последний баг репорт.,1,1,0,0
+test-1,6,phonetic,Открой Slack и посмотри последний bug report,Slack|bug report,0 ru,Открой Slack и посмотри последний баг репорт.,Открой Slack и посмотри последний баг репорт.,1,1,0,0
+test-1,6,joined,Открой Slack и посмотри последний bug report,Slack|bug report,0 ru,Открой Slack и посмотри последний bug report.,Открой Slack и посмотри последний bug report.,2,2,1,1
+test-1,6,paused,Открой Slack и посмотри последний bug report,Slack|bug report,0 ru,Открой Slack и посмотри последний bug report...,Открой Slack и посмотри последний bug report...,2,2,1,1
+test-1,0,ru,Проверку закончим в четверг после обеда,,0 ru,Проверку закончим в четверг после обеда.,Проверку закончим в четверг после обеда.,0,0,1,1
+test-1,0,en,Please check the latest changes before the meeting,,0 en,Please check the latest changes before the meeting...,Please check the latest changes before the meeting...,0,0,1,1
+test-1,0,turns,Проверку закончим в четверг после обеда Please check the latest changes before the meeting,,0 ru / 50368 en,Проверку закончим в четверг после обеда. Please check the latest changes before the meeting...,Проверку закончим в четверг после обеда. Please check the latest changes before the meeting...,0,0,1,1
