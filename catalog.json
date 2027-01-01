@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "api": 10,
+  "version": 2,
+  "files": [
+    {
+      "name": "en-ru-uk.tzf",
+      "size": 38257705,
+      "sha256": "4edfacbfdcdc84450510b517172ef2244b6e1562eb85afbcb9e7c2ba3f05c8a8"
+    },
+    {
+      "name": "silero_vad.onnx",
+      "size": 2204103,
+      "sha256": "f6f4407b41e05e277e7f5cfd9b9ae957b1dfe763c6076a934734c0b448e09b31"
+    },
+    {
+      "name": "tinylid.bin",
+      "size": 4443098,
+      "sha256": "fd4535843d26625a3267b5ca269e145007c62188da718672930bb409653e64bc"
+    },
+    {
+      "name": "segment.onnx",
+      "size": 5992913,
+      "sha256": "220ad67ca923bef2fa91f2390c786097bf305bceb5e261d4af67b38e938e1079"
+    },
+    {
+      "name": "speaker.onnx",
+      "size": 26534404,
+      "sha256": "6928c40c3b5c695352998c261cb6f2250c4e52a991e324c0f63c2e10fe7c31f8"
+    },
+    {
+      "name": "echo.onnx",
+      "size": 2266246,
+      "sha256": "566ac2014fec44c2dbb18ecddbf128e536e21ca6f1caadd36e88a44c0fa3663b"
+    },
+    {
+      "name": "nemotron-q8.gguf",
+      "size": 106179488,
+      "sha256": "336df6350dce2ea5ff06aa6e2b249d331a859ced13305fbb45c44bdb3c0abe20"
+    },
+    {
+      "name": "redimnet2-b2.onnx",
+      "size": 15894196,
+      "sha256": "61db305f92565228247b2f4ff5d134d0783bb0a5935846cf75981431946d0529"
+    }
+  ]
+}
