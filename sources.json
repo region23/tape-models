@@ -5,14 +5,14 @@
       "id": "tinyasr-ru-it",
       "provider": "huggingface",
       "repo": "alesha-pro/TinyASR-RU-IT",
-      "revision": "c3d8df9b27118436ae9df41742723c4b245c2f48",
+      "revision": "f485418f3326d2b9c07fa233f4f529b9678b3b40",
       "path": "en-ru-uk.tzf.gz",
       "license_path": "LICENSE",
       "license_sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
       "format": "gzip",
-      "source_sha256": "19095dbbc304eb28293facf1270681c0ebb316311901f8fd925fce3454119645",
+      "source_sha256": "958637b6342deec87e18c991a19368440772367447c94f438f2d05c27f0515cf",
       "file": "en-ru-uk.tzf",
-      "sha256": "93a098c8826cf91c36ecdcfb8b07a8687be23bdf7b69c4073edfa012b9924e36"
+      "sha256": "4edfacbfdcdc84450510b517172ef2244b6e1562eb85afbcb9e7c2ba3f05c8a8"
     },
     {
       "id": "silero-vad",
